@@ -10,7 +10,7 @@ A Velocity/BungeeCord plugin that uses [Geyser](https://geysermc.org/)'s API to 
 
 ## Why does this plugin exist?
 
-Bedrock Edition only accepts resource packs **once** — during login, before the player actually joins a server. Packs can't be swapped while the player is online.
+Bedrock Edition only accepts resource packs **once** during login, before the player actually joins a server. Packs can't be swapped while the player is online.
 
 GeyserPackSync works around this: when a Bedrock player switches to a server with a different pack, the plugin transfers them back to the proxy automatically. On reconnect, Geyser sends the correct pack for the server they were heading to, and the player lands where they intended with the right pack applied. Java players are never affected.
 
