@@ -16,10 +16,10 @@ GeyserPackSync works around this: when a Bedrock player switches to a server wit
 
 ## What's new in this fork
 
-- **Current version support** built against the current Geyser API (2.11), Velocity 3.5, and BungeeCord 26.1. Works with Java backends from 1.18.2 up to 26.2, and with all Bedrock versions the current Geyser release supports.
-- **`ignore-unconfigured-servers` option** *(default: on)* servers without a configured pack folder are ignored entirely: players keep their current packs, and no transfer/reconnect is triggered. Fixes upstream issues [#28](https://github.com/onebeastchris/GeyserPackSync/issues/28) and [#29](https://github.com/onebeastchris/GeyserPackSync/issues/29).
-- **More robust pack loading** a single broken pack file is logged and skipped instead of breaking pack loading for the whole session.
-- **Stability fixes** resolved several potential errors during server switching.
+- **Current version support:** built against the current Geyser API (2.11), Velocity 3.5, and BungeeCord 26.1. Works with Java backends from 1.18.2 up to 26.2, and with all Bedrock versions the current Geyser release supports.
+- **`ignore-unconfigured-servers` option** *(default: on)*: servers without a configured pack folder are ignored entirely: players keep their current packs, and no transfer/reconnect is triggered. Fixes upstream issues [#28](https://github.com/onebeastchris/GeyserPackSync/issues/28) and [#29](https://github.com/onebeastchris/GeyserPackSync/issues/29).
+- **More robust pack loading:** a single broken pack file is logged and skipped instead of breaking pack loading for the whole session.
+- **Stability fixes:** resolved several potential errors during server switching.
 
 ## Requirements
 
@@ -27,10 +27,10 @@ GeyserPackSync works around this: when a Bedrock player switches to a server wit
 |---|---|
 | Proxy | Velocity, BungeeCord, or Waterfall |
 | Java | 21 or newer on the proxy |
-| Geyser | A recent build on the proxy (2.6.2 minimum latest recommended) |
+| Geyser | A recent build on the proxy (2.6.2 minimum, latest recommended) |
 | Floodgate | Optional, but recommended for more reliable Bedrock player detection |
 
-Backend servers older than the current version work as usual through [ViaVersion](https://viaversion.com/) the plugin itself places no limits on backend versions.
+Backend servers older than the current version work as usual through [ViaVersion](https://viaversion.com/). The plugin itself places no limits on backend versions.
 
 ## Installation
 
@@ -71,7 +71,7 @@ debug: false
 
 ## Known limitations
 
-- Forced hosts, or players logging back in directly to a non-default server, are not fully supported the plugin can't know which pack to send before the first server is chosen. `kick-on-mismatch` controls what happens in that case.
+- Forced hosts, or players logging back in directly to a non-default server, are not fully supported, because the plugin can't know which pack to send before the first server is chosen. `kick-on-mismatch` controls what happens in that case.
 - Pack swapping requires the automatic reconnect; that is inherent to how Bedrock handles resource packs and cannot be avoided.
 
 ## Building from source
@@ -84,7 +84,7 @@ Requires JDK 21+. The deployable jars are produced in `velocity/build/libs/` and
 
 ## Credits & license
 
-- Original plugin by [onebeastchris](https://github.com/onebeastchris) all credit for the core design and implementation.
+- Original plugin by [onebeastchris](https://github.com/onebeastchris), all credit for the core design and implementation.
 - Maintained fork by GalaxyModz Development.
 - Licensed under the [MIT License](LICENSE), same as the original.
 
